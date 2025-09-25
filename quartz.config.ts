@@ -29,28 +29,29 @@ const config: QuartzConfig = {
       },
       colors: {
         lightMode: {
-          light: "#faf8f8",
-          lightgray: "#e5e5e5",
-          gray: "#b8b8b8",
-          darkgray: "#4e4e4e",
-          dark: "#2b2b2b",
-          secondary: "#284b63",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#fff23688",
+          light: "#ffffff",        // Fondo principal claro
+          lightgray: "#f2f2f2",    // Fondos secundarios
+          gray: "#b0b0b0",         // Líneas/elementos neutros
+          darkgray: "#333333",     // Texto secundario
+          dark: "#000000",         // Texto principal
+          secondary: "#1a4d8f",    // Azul institucional (seriedad, confianza)
+          tertiary: "#2e7d32",     // Verde sobrio (enlaces, detalles)
+          highlight: "rgba(26, 77, 143, 0.1)", // Resaltado suave
+          textHighlight: "#fff17688",          // Amarillo pálido para resaltar texto
         },
         darkMode: {
-          light: "#161618",
-          lightgray: "#393639",
-          gray: "#646464",
-          darkgray: "#d4d4d4",
-          dark: "#ebebec",
-          secondary: "#7b97aa",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#b3aa0288",
+          light: "#121212",        // Fondo principal oscuro
+          lightgray: "#1e1e1e",    // Fondos secundarios
+          gray: "#707070",         // Líneas/elementos neutros
+          darkgray: "#d0d0d0",     // Texto secundario
+          dark: "#ffffff",         // Texto principal
+          secondary: "#64b5f6",    // Azul claro (resalta bien en oscuro)
+          tertiary: "#81c784",     // Verde claro sobrio
+          highlight: "rgba(100, 181, 246, 0.15)", // Resaltado suave
+          textHighlight: "#ffd54f88",           // Amarillo tenue para resaltar texto
         },
-      },
+      }
+
     },
   },
   plugins: {
