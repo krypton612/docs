@@ -56,8 +56,8 @@ Se incluyen tanto las **bases teóricas** como la **parte práctica**, abarcando
 - [x] Programar controladores, resources y rutas en Laravel  
 - [ ] ~~Integrar MySQL (descartado)~~  
 - [x] Crear contenedor de Docker y Docker Compose  
-- [ ] Integrar con el stack ELK  
-- [ ] Validar visualización en Kibana  
+- [x] Integrar con el stack ELK  
+- [x] Validar visualización en Kibana  
 
 ---
 
