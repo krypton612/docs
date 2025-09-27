@@ -1,0 +1,3 @@
+Un framework web, es un conjunto de componentes con un diseño reutilizable que facilita y agiliza el desarrollo de aplicaciones Web. Se basan principalmente en el Modelo Vista Controlador (MVC), ofreciendo mecanismos para mejorar la integración con otras herramientas para la implementación de las capas de negocio y presentación. (Constanzo & Casas, 2018, p. 642)
+
+Constanzo, M. A., & Casas, S. I. (2018). Usabilidad de Framework Web: identificación de problemas y propuesta de evaluación. In _XXIV Congreso Argentino de Ciencias de la Computación (La Plata, 2018)._.

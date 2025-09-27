@@ -13,6 +13,8 @@ El desarrollo de software hace referencia a un conjunto de actividades informát
 
 Metodología de desarrollo [[Incremental]]
 Metodología de desarrollo [[Kanban]]
+
+IBM. (s.f.). _¿Que es el desarrollo de software?_ IBM: https://www.ibm.com/es-es/topics/software-development
 ## Metadatos
 ---
 autor: IBM

@@ -1,0 +1,3 @@
+Según Iglesias (2012) afirma que un lenguaje de programación es un conjunto de instrucciones, operadores y reglas de sintaxis y semánticas, que se ponen a disposición del programador para que éste pueda comunicarse con los dispositivos de hardware y software existentes. El idioma artificial que constituyen los operadores, instrucciones y reglas tiene el objetivo de facilitar la tarea de crear programas, permitiendo con un mayor nivel de abstracción realizar las mismas operaciones que se podrían realizar utilizando código de máquina, (p.14)
+
+Iglesias, C. C. (2012). _Entornos de Desarrollo (GRADO SUPERIOR)_. Grupo Editorial Ra-ma.
