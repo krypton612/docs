@@ -4,7 +4,7 @@
 
   ## 📌 Descripción
 
-Este sitio web contiene todas las **correcciones, avances, notas y documentación** relacionados con mi tesis.
+Este sitio web contiene todas las **correcciones, avances, notas y documentación** relacionados con mi proyecto de grado.
 
 El proyecto busca [[DISEÑO DE UNA DISTRIBUCIÓN LINUX DERIVADA DE DEBIAN PARA EL DESPLIEGUE DE HONEYPOTS DE SEGURIDAD EN LA ESCUELA MILITAR DE INGENIERÍA UNIDAD ACADÉMICA DEL TRÓPICO]] orientada a la implementación de honeypots de seguridad para la **Escuela Militar de Ingeniería (EMI)** asi tambien contribuyendo a la seguridad y desarrollo de software en bolivia [[Desarrollo de software]].
 
@@ -28,7 +28,7 @@ Archivos en donde se detallan los **pendientes** y **planificación del proyecto
 
 - `Correcciones/`
 
-Ajustes y feedback aplicados a la tesis.
+Ajustes y feedback aplicados al trabajo de grado.
 
 ---
 ## 🎯 Objetivos del Honeypot en Laravel
@@ -50,13 +50,37 @@ Ajustes y feedback aplicados a la tesis.
  - **Contenedores:** [[Docker]] & Docker Compose
  - **Stack de análisis:** ELK (Filebeat, Logstash, Elasticsearch, Kibana)
  - **Testing de seguridad:** dirsearch, hydra, curl, Burp Suite
-  
+
+---
+ 
+## ✅ Correcciones propuestas 1 
+
+- [x] Integrar el objetivo especifico crear | construir o integrar un honeypot nuevo para la EMI [[0. Introduccion a los honeypot en Laravel]]
+- [x] Remplazar rafael aguilera por una mejor fuente [[Suse]]
+- [x] Remplazar zuñiga por una mejor fuente [[Red Hat]]
+- [x] Reemplazar pham por una mejor fuente [[Metodología Kanban]]
+- [x] Remplazar Jarol Smith en Funciones de los sistemas operativos por una mejor fuente [[Desarrollo de software]]
+---
+ 
+## ✅ Correcciones propuestas 2
+ 
+- [x] Eliminar o agregar el segundo verbo de ==Configurar y optimizar las herramientas para la detección de amenazas==
+- [x] Eliminar clasificador Libros - Sitios Web en Bibliografía
+- [x] Eliminar y reemplazar toda cita a la referencia *Acedo, L. (15 de Septiembre de 2023). Internetizado. Internetizado:*  nuevas citas para acedo [[Debian Linux]].
+- [x] Eliminar y reemplazar toda cita a la referencia *Altube, R. (5 de Noviembre de 2021). Open Webinars. Open Webinars*: nueva cita para altube [[Kali linux]]
+- [x] Eliminar y reemplazar toda cita a la referencia *Flores, F. (12 de Octubre de 2024). Cloud Native. Glossary:* nueva cita para flores [[Orquestación de contenedores]] y [[Debian Linux]]
+- [x] Eliminar y reemplazar toda cita a la referencia *Mancuzo, G. (13 de Mayo de 2021). Comparasoftware. Comparasoftware:* nueva cita para mancuzo [[Metodología Incremental]]
+- [x] Eliminar y reemplazar toda cita a la referencia *Marujita. (12 de Marzo de 2022). Muytecnologicos. Muytecnologicos:* nueva cita para marujita [[MacOS]]
+- [x] Eliminar y reemplazar toda cita a la referencia *Mesh, J. (29 de 03 de 2020). Metodología Kanban. Retrieved 20 de 9 de 2023, from*: nueva cita para mesh [[Metodología Kanban]]
+- [x] Eliminar y reemplazar toda cita a la referencia *SystemsBlog. (10 de Abril de 2019). SystemsBlog Blog. SystemsBlog:*  nueva cita para SystemsBlog [[Honeypot]]
+- [x] Eliminar y reemplazar toda cita a la referencia *Vidal, S. (19 de Diciembre de 2023). Tecnobits. Tecnobits*: nueva cita para vidal [[Distribucion]] y [[Arch]]
+- [x] Eliminar y reemplazar toda cita a la referencia *Zúñiga, F. G. (26 de 11 de 2024). Arsys. Arsys:* nueva cita para zuñiga [[Red Hat]]
 
 ---
 
   
 
-## ✅ Estado de Avance
+## ✅ Plan de Trabajo marco practico
 
   
 
@@ -128,4 +152,4 @@ Ajustes y feedback aplicados a la tesis.
 
 ✍️ Autor: [[Krypton612 - Ronald Diaz]]
 
-📅 Proyecto desarrollado en el marco de la tesis de grado.
+📅 Proyecto desarrollado en el marco del trabajo de grado.

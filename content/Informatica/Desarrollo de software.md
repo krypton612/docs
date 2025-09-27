@@ -11,8 +11,8 @@ El desarrollo de software hace referencia a un conjunto de actividades informát
 - **Software de aplicación** (aplicaciones o apps), que ayuda a los usuarios a realizar tareas. Por ejemplo, conjuntos de productividad ofimática, software de gestión de datos, reproductores multimedia y programas de seguridad. Las aplicaciones también se refieren a aplicaciones web y móviles como las que se utilizan para comprar en Amazon.com, socializar con Facebook o publicar fotos en Instagram.
 ## Metodologías de desarrollo de software
 
-Metodología de desarrollo [[Incremental]]
-Metodología de desarrollo [[Kanban]]
+Metodología de desarrollo [[Metodología Incremental]]
+Metodología de desarrollo [[Metodología Kanban]]
 
 IBM. (s.f.). _¿Que es el desarrollo de software?_ IBM: https://www.ibm.com/es-es/topics/software-development
 ## Metadatos
